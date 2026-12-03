@@ -373,11 +373,13 @@ export {
 	type McpSseTransportConfig,
 	type McpStdioTransportConfig,
 	type McpStreamableHttpTransportConfig,
+	type McpToolAnnotations,
 	type McpToolCallRequest,
 	type McpToolCallResult,
 	type McpToolDescriptor,
 	type McpToolNameTransform,
 	type McpToolProvider,
+	normalizeMcpToolAnnotations,
 	type ProbeMcpServerConnectionOptions,
 	type ProbeMcpServerConnectionResult,
 	parseMcpServerRegistration,
@@ -794,7 +796,6 @@ export type {
 	CaptureAgentUnexpectedReasoningTokensInput,
 	CaptureCompactionExecutedProperties,
 	CaptureCompactionSkippedProperties,
-	GitSnapshotProperties,
 	TelemetryAgentIdentityProperties,
 	TelemetryAgentKind,
 	TelemetryCompactionMode,
@@ -818,7 +819,6 @@ export {
 	captureConversationTurnEvent,
 	captureDiffEditFailure,
 	captureExtensionActivated,
-	captureGitSnapshot,
 	captureHookDiscovery,
 	captureMentionFailed,
 	captureMentionSearchResults,
@@ -1061,6 +1061,7 @@ export {
 	ToolPresets,
 	truncateCommandOutput,
 } from "./extensions/tools";
+export { createHubMcpApi, type HubMcpApi } from "./hub/client/mcp";
 export { createHubPluginCommandsApi } from "./hub/client/plugin-commands";
 export { createHubProvidersApi } from "./hub/client/providers";
 export * from "./remote/remote-environments";
